@@ -1,3 +1,3 @@
 # EvilHangman
 
-หกฟก
+Author : CSC319 Group 15
