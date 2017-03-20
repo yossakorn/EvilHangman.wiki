@@ -2,7 +2,7 @@
 
 ## Use Case Diagram
 
-![](https://raw.githubusercontent.com/yossakorn/EvilHangman/UseCase HM2.png)
+![](https://raw.githubusercontent.com/yossakorn/EvilHangman/master/UseCase HM2.png)
 
 admin provide length of word 
 check word  with families method look for, but system make it
