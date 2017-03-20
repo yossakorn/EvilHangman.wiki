@@ -25,7 +25,7 @@ Notice: The tasks are related to commits
 * Created the diagram in [Use case Diagram](https://github.com/yossakorn/EvilHangman/wiki/Related-Diagram#use-case-diagram) and Activity Diagram .
 * Roughly designed the relationship of the Player and Game
 * Detailed the class Evil, Dictionary and Play
-* Commited the initial use case Diagram and activity Diagram design in commit 
+* Commited the initial use case Diagram and activity Diagram design in commit (เลขcommitอะไร)
 
 
 
