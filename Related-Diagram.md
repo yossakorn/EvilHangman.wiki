@@ -1,4 +1,4 @@
-● Class Diagram ● Sequence Diagram ● Use Case Diagram ● Other Related Diagram
+# ● Class Diagram ● Sequence Diagram ● Use Case Diagram ● Other Related Diagram
 
 ## Use Case Diagram
 
@@ -11,3 +11,7 @@ choose word after check word
 Player start game and input letter on gap after input word letter check  and update letter is no user 
 Player incorrect number of words to lost
 Player correct number of words to win
+
+## Class Diagram
+
+![](https://raw.githubusercontent.com/yossakorn/EvilHangman/master/Evil%20Hangman_ClassDiagram.png)
