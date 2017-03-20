@@ -18,4 +18,4 @@ Player correct number of words to win
 
 ## Sequence Diagram
 
-https://raw.githubusercontent.com/yossakorn/EvilHangman/master/sequence%20diagram.PNG![](https://raw.githubusercontent.com/yossakorn/EvilHangman/master/sequence%20diagram.PNG)
+![](https://raw.githubusercontent.com/yossakorn/EvilHangman/master/sequence%20diagram.PNG)
