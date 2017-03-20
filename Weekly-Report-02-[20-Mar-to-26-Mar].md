@@ -5,7 +5,7 @@ This week, We designed the project as well as activity diagrams, use case diagra
 Notice: The tasks are related to commits
 
 
-**Ms.Kanokrat Lertpakdeewong **
+**Ms.Kanokrat Lertpakdeewong**
 
 * Created the diagram in [Sequence Diagram](https://github.com/yossakorn/EvilHangman/wiki/Related-Diagram#sequence-diagram).
 * Roughly designed the relationship of the classes and method
