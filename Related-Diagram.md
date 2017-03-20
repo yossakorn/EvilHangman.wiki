@@ -15,3 +15,7 @@ Player correct number of words to win
 ## Class Diagram
 
 ![](https://raw.githubusercontent.com/yossakorn/EvilHangman/master/Evil%20Hangman_ClassDiagram.png)
+
+## Sequence Diagram
+
+https://raw.githubusercontent.com/yossakorn/EvilHangman/master/sequence%20diagram.PNG![](https://raw.githubusercontent.com/yossakorn/EvilHangman/master/sequence%20diagram.PNG)
