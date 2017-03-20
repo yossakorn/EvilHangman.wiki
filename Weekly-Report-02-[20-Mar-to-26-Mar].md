@@ -27,7 +27,7 @@ Notice: The tasks are related to commits
 * Edit and update Use case diagram
 * Roughly designed the relationship of the Player and Game
 * Detailed the class Evil, Dictionary and Play
-* Commited the initial use case Diagram and activity Diagram design in commit f0ec063 
+* Commited the initial use case Diagram and activity Diagram design in commit 1a1f691  
 
 
 
