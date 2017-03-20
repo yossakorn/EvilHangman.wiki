@@ -1,7 +1,9 @@
 # Weekly Report
 
-This week, We designed the project as well as activity diagrams, use case diagrams, sequence diagram, and class diagram in this week. 
+This week, We designed the project as well as activity diagrams, use case diagrams, sequence diagram, and class diagram in this week.
+
 Notice: The tasks are related to commits
+
 
 **Ms.Kanokrat Lertpakdeewong **
 
