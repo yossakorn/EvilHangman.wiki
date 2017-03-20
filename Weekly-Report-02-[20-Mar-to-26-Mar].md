@@ -10,7 +10,6 @@ Notice: The tasks are related to commits
 * Created the sequence diagram in [Sequence Diagram](https://github.com/yossakorn/EvilHangman/wiki/Related-Diagram#sequence-diagram).
 * Roughly designed the relationship of the classes and method
 * Detailed the class Evil, Dictionary and Play
-* Add API in API[API Document](https://github.com/yossakorn/EvilHangman/wiki/API-Document#api)
 * Commited the initial sequence diagram design in commit f0ec063
 
 **Mr.Yossakorn Tessen**
@@ -18,6 +17,7 @@ Notice: The tasks are related to commits
 * Created the class diagram in [Class Diagram](https://github.com/yossakorn/EvilHangman/wiki/Related-Diagram#class-diagram).
 * Roughly designed the relationship of the classes
 * Detailed the class Evil, Dictionary and Play
+* Add API in API[API Document](https://github.com/yossakorn/EvilHangman/wiki/API-Document#api)
 * Commited the initial class diagram design in commit 2bf7fb3
 
 
