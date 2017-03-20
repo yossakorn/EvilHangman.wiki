@@ -6,8 +6,7 @@
 
 In this game. Player have a role to start game and choose length of word then input letter on blank after input word letter, it will check and update letter and amount of guess. 
 
-Player incorrect number of words to lost the player will lose ,if the total of guesses is have been use at all and the word aren't correct
-
+Player will lose ,if the total of guesses is have been use at all and the word aren't correct
 Player will win , if every blanks have letter(guesses correctly).
 
 ## Class Diagram
