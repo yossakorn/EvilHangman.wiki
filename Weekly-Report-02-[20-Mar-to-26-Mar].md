@@ -23,7 +23,7 @@ Notice: The tasks are related to commits
 
 **Mr.Kitsada Lertwongkuson**
 
-* Created the Use case diagram and Activity diagram in [Use case Diagram](https://github.com/yossakorn/EvilHangman/wiki/Related-Diagram#use-case-diagram) and Activity Diagram .
+* Created the Activity diagram in Activity Diagram .
 * Edit and update Use case diagram
 * Roughly designed the relationship of the Player and Game
 * Detailed the class Evil, Dictionary and Play
