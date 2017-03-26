@@ -16,3 +16,6 @@ Player will win , if every blanks have letter(guesses correctly).
 ## Sequence Diagram
 
 ![](https://raw.githubusercontent.com/yossakorn/EvilHangman/master/sequence%20diagram.PNG)
+
+## Activity Diagram
+![](https://raw.githubusercontent.com/yossakorn/EvilHangman/master/Activity%20Diagram.png)
