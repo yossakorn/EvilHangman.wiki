@@ -18,7 +18,7 @@ Notice: The tasks are related to commits
 * Roughly designed the relationship of the classes
 * Detailed the class Evil, Dictionary and Play
 * Add API in [API Document](https://github.com/yossakorn/EvilHangman/wiki/API-Document#api)
-* Commited the initial class diagram design in commit 2bf7fb3
+* Commited the initial class diagram design in commit 2bf7fb3 , e4f9824
 
 
 **Mr.Kitsada Lertwongkuson**
