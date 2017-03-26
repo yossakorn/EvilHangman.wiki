@@ -14,16 +14,16 @@ Notice: The tasks are related to commits
 
 **Mr.Yossakorn Tessen**
 
-* Created the class diagram in [Class Diagram](https://github.com/yossakorn/EvilHangman/wiki/Related-Diagram#class-diagram).
+* Created the class diagram in [Class Diagram](https://github.com/yossakorn/EvilHangman/wiki/Related-Diagram#class-diagram) and [Activity Diagram](https://github.com/yossakorn/EvilHangman/wiki/Related-Diagram#activity-diagram).
 * Roughly designed the relationship of the classes
 * Detailed the class Evil, Dictionary and Play
-* Add API in API[API Document](https://github.com/yossakorn/EvilHangman/wiki/API-Document#api)
+* Add API in [API Document](https://github.com/yossakorn/EvilHangman/wiki/API-Document#api)
 * Commited the initial class diagram design in commit 2bf7fb3
 
 
 **Mr.Kitsada Lertwongkuson**
 
-* Created the Activity diagram in Activity Diagram .
+* Created the diagram in [Use Case Diagram](https://github.com/yossakorn/EvilHangman/wiki/Related-Diagram#use-case-diagram) .
 * Edit and update Use case diagram
 * Roughly designed the relationship of the Player and Game
 * Detailed the class Evil, Dictionary and Play
