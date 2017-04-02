@@ -1,4 +1,4 @@
-This week, Our group adjust and design case diagrams, Activity Diagram in this week. Otherwise,this week there are a Project group meeting with CSC105 on Tuesday 28 ,2017.
+This week, Our group adjust and design Case diagrams, Activity Diagram in this week. Otherwise, this week there are a Project group meeting with CSC105 on Tuesday 28 ,2017.
 
 Notice: The tasks are related to commit.
 
