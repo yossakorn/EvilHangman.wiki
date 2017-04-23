@@ -1,4 +1,4 @@
-Burndown Chart at 20-26 Mar 2017
+Burndown Chart at 27 Mar to 2 Apr 2017
 ***
 ![](https://raw.githubusercontent.com/yossakorn/EvilHangman/master/27-2.png)
 
