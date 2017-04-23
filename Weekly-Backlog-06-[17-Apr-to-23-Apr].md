@@ -5,19 +5,19 @@ Burndown Chart at 17 to 23 Apr 2017
 ***
  Day       |Sprint |Date               |Add |Done |Remain
  ----------|-------|-----|-----|-------|---------------------
- 1         |1      |27/03/2017         |0   |0       |0
- 2         |1      |28/03/2017         |1   |0       |1
- 3         |1      |29/03/2017         |0   |0       |1
- 4         |1      |30/03/2017         |0   |0       |1
- 5         |1      |31/03/2017         |0   |0       |1
- 6         |1      |01/04/2017         |0   |0       |1
- 7         |1      |02/04/2017         |0   |0       |1
+ 1         |1      |17/04/2017         |0   |0       |1
+ 2         |1      |18/04/2017         |0   |0       |1
+ 3         |1      |19/04/2017         |0   |0       |1
+ 4         |1      |20/04/2017         |2   |0       |3
+ 5         |1      |21/04/2017         |0   |0       |3
+ 6         |1      |22/04/2017         |0   |0       |3
+ 7         |1      |23/04/2017         |0   |0       |3
 
 Activity
 
 ***
 Backlog           |Date       |Action                |By
 ------------------|-----------|----------------------|-----------
-AIP Document      |28/03/2017 |Created in backlog    |Yossakorn
-AIP Document      |28/03/2017 |Moved to doing        |Yossakorn
+Create read/write file method      |20/04/2017 |Created in backlog    |Yossakorn
+Create class main                  |20/04/2017 |Created in backlog    |Kanokrat
 
