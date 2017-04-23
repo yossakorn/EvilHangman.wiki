@@ -16,6 +16,15 @@ Burndown Chart at 20-26 Mar 2017
 Activity
 
 ***
-Backlog    |Date       |Action     |By
------------|-----------|-----------|-----------
-Activity   |20/03/2017 |Created    |Yossakorn
+Backlog           |Date       |Action                |By
+------------------|-----------|----------------------|-----------
+Activity Diagram  |20/03/2017 |Created in backlog    |Kitsada
+Class Diagram     |20/03/2017 |Created in backlog    |Kanokrat
+Activity Diagram  |20/03/2017 |Moved to doing        |Yossakorn
+Class Diagram     |20/03/2017 |Moved to doing        |Yossakorn
+Usecase Diagram   |21/03/2017 |Created in backlog    |Kitsada 
+Sequence Diagram  |21/03/2017 |Created in backlog    |Kanokrat
+Activity Diagram  |21/03/2017 |Moved to Completed    |Yossakorn
+Class Diagram     |21/03/2017 |Moved to Completed    |Yossakorn
+
+
