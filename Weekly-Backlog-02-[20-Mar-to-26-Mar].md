@@ -24,7 +24,11 @@ Activity Diagram  |20/03/2017 |Moved to doing        |Yossakorn
 Class Diagram     |20/03/2017 |Moved to doing        |Yossakorn
 Usecase Diagram   |21/03/2017 |Created in backlog    |Kitsada 
 Sequence Diagram  |21/03/2017 |Created in backlog    |Kanokrat
+Usecase Diagram   |21/03/2017 |Moved to doing        |Yossakorn 
+Sequence Diagram  |21/03/2017 |Moved to doing        |Yossakorn
 Activity Diagram  |21/03/2017 |Moved to Completed    |Yossakorn
 Class Diagram     |21/03/2017 |Moved to Completed    |Yossakorn
+Usecase Diagram   |22/03/2017 |Moved to Completed    |Yossakorn 
+Sequence Diagram  |22/03/2017 |Moved to Completed    |Yossakorn
 
 
