@@ -20,4 +20,6 @@ Backlog           |Date       |Action                |By
 ------------------|-----------|----------------------|-----------
 Create read/write file method      |20/04/2017 |Created in backlog    |Yossakorn
 Create class main                  |20/04/2017 |Created in backlog    |Kanokrat
+Create read/write file method      |21/04/2017 |Moved to doing        |Kitsada
+Create class main                  |21/04/2017 |Moved to doing        |Kitsada
 
