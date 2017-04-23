@@ -1,6 +1,6 @@
 Burndown Chart at 17 to 23 Apr 2017
 ***
-![](https://raw.githubusercontent.com/yossakorn/EvilHangman/master/27-2.png)
+![](https://raw.githubusercontent.com/yossakorn/EvilHangman/master/17-23.png)
 
 ***
  Day       |Sprint |Date               |Add |Done |Remain
