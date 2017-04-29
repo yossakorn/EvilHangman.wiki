@@ -1,6 +1,6 @@
-Burndown Chart at 17 to 23 Apr 2017
+Burndown Chart at 24 to 30 Apr 2017
 ***
-![](https://raw.githubusercontent.com/yossakorn/EvilHangman/master/17-23.png)
+![](https://raw.githubusercontent.com/yossakorn/EvilHangman/master/24-30.png)
 
 ***
  Day       |Sprint |Date               |Add |Done |Remain
@@ -18,7 +18,7 @@ Activity
 ***
 Backlog           |Date       |Action                |By
 ------------------|-----------|----------------------|-----------
-Create read/write file method      |20/04/2017 |Created in backlog    |Yossakorn
-Create class main                  |20/04/2017 |Created in backlog    |Kanokrat
-Create read/write file method      |21/04/2017 |Moved to doing        |Kitsada
-Create class main                  |21/04/2017 |Moved to doing        |Kitsada
+Create evil project     |26/04/2017 |Created in backlog    |Kanokrat 
+Create project          |26/04/2017 |Created in backlog    |Yossakorn
+Create evil project     |26/04/2017 |Moved to doing        |Kitsada
+Create project          |26/04/2017 |Moved to doing        |Kitsada
